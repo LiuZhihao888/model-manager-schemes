@@ -1,9 +1,9 @@
 [
   {
-    "id": "sc-my8g6uxa-3mh",
-    "name": "刘志豪 对各个模型的分类V2-12-29",
+    "id": "sc-my8his0l-7eu",
+    "name": "刘志豪 对各个模型的分类方案V3-12-29",
     "author": "刘志豪",
-    "updatedAt": 1798533132814,
+    "updatedAt": 1798535368533,
     "cats": [
       {
         "id": "c1",
@@ -16,12 +16,6 @@
         "name": "模型-统计报表变革",
         "icon": "📊",
         "short": "模型-统计报表变革"
-      },
-      {
-        "id": "c3",
-        "name": "模型-10-22 汇报完整材料 demo",
-        "icon": "🚨",
-        "short": "10-22 汇报"
       },
       {
         "id": "c4",
@@ -46,6 +40,24 @@
         "name": "展示-规程图解与汇报",
         "icon": "📚",
         "short": "规程图解与汇报"
+      },
+      {
+        "id": "cmy8hb3huzz1",
+        "name": "混凝土链预警模型",
+        "icon": "🚨",
+        "short": "混凝土链预警模型"
+      },
+      {
+        "id": "cmy8hbbjjydy",
+        "name": "配合比报告审查系统",
+        "icon": "📋",
+        "short": "配合比报告审查系统"
+      },
+      {
+        "id": "cmy8hc2goft2",
+        "name": "混凝土生产过程全链条监控",
+        "icon": "🚚",
+        "short": "混凝土生产过程全链条监控"
       }
     ],
     "items": [
@@ -86,7 +98,7 @@
         "pinned": 0,
         "pinAt": 0,
         "tags": [
-          "去除"
+          "去除旧版"
         ]
       },
       {
@@ -150,7 +162,7 @@
       },
       {
         "id": 6,
-        "cat": "c3",
+        "cat": "cmy8hb3huzz1",
         "title": "混凝土链预警模型 · 交互原型 V1.0",
         "origTitle": "混凝土链预警模型 · 交互原型 V1.0",
         "dt": "2026-10-22",
@@ -169,7 +181,7 @@
       },
       {
         "id": 7,
-        "cat": "c3",
+        "cat": "cmy8hbbjjydy",
         "title": "配合比报告审查系统",
         "origTitle": "配合比报告审查系统",
         "dt": "2026-10-20",
@@ -181,14 +193,14 @@
         "blobKey": "",
         "path": "",
         "author": "",
-        "order": 1,
+        "order": 0,
         "pinned": 0,
         "pinAt": 0,
         "tags": []
       },
       {
         "id": 8,
-        "cat": "c3",
+        "cat": "cmy8hc2goft2",
         "title": "视频坍落度监控",
         "origTitle": "视频坍落度监控",
         "dt": "2026-10-22",
@@ -200,7 +212,7 @@
         "blobKey": "",
         "path": "",
         "author": "",
-        "order": 2,
+        "order": 0,
         "pinned": 0,
         "pinAt": 0,
         "tags": []
