@@ -1,0 +1,393 @@
+[
+  {
+    "id": "sc-my844174-ilg",
+    "author": "专班默认",
+    "updatedAt": 1798512845585,
+    "cats": [
+      {
+        "id": "c1",
+        "name": "模型-做供需模型",
+        "icon": "📦",
+        "short": "做供需模型"
+      },
+      {
+        "id": "c2",
+        "name": "模型-！做统计报表变革",
+        "icon": "📊",
+        "short": "！做统计报表变革"
+      },
+      {
+        "id": "c3",
+        "name": "模型-10-22 汇报完整材料 demo",
+        "icon": "🚨",
+        "short": "10-22 汇报"
+      },
+      {
+        "id": "c4",
+        "name": "模型-发货单与发运审批流",
+        "icon": "🚚",
+        "short": "发货单与发运审批"
+      },
+      {
+        "id": "c5",
+        "name": "模型-混凝土链三单样表",
+        "icon": "📋",
+        "short": "混凝土链三单样表"
+      },
+      {
+        "id": "c6",
+        "name": "工具-本地网页工具（最新版）",
+        "icon": "🛠️",
+        "short": "本地网页工具"
+      },
+      {
+        "id": "c7",
+        "name": "展示-规程图解与汇报",
+        "icon": "📚",
+        "short": "规程图解与汇报"
+      }
+    ],
+    "items": [
+      {
+        "id": 1,
+        "cat": "c1",
+        "title": "V3-供需闭环版",
+        "desc": "需求—库存—采购闭环，MRP 按需排采与齐套匹配度对照，原项目含 PRD/测试。",
+        "order": 1,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 2,
+        "cat": "c1",
+        "title": "V2-齐套校验版",
+        "desc": "按浇筑计划校验八种原材料齐套情况，定位缺口与短边约束。",
+        "order": 2,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 3,
+        "cat": "c1",
+        "title": "混凝土原材料库存供需校验模型 · 驾驶舱版 V2",
+        "desc": "原材料库存与供需校验驾驶舱版 V2，一屏掌握库存与缺口态势。",
+        "order": 0,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [
+          "k1展示"
+        ],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 4,
+        "cat": "c1",
+        "title": "混凝土浇筑计划预测模型 · Demo",
+        "desc": "基于浇筑计划与配合比的未来需求预测演示。",
+        "order": 3,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 5,
+        "cat": "c2",
+        "title": "混凝土链统计报表变革-V1.1",
+        "desc": "混凝土链统计报表体系变革方案 V1.1，展示报表口径与流程重构。",
+        "order": 0,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 6,
+        "cat": "c3",
+        "title": "混凝土链预警模型 · 交互原型 V1.0",
+        "desc": "8 大环节 52 条规则、态势大屏与预警处置闭环交互原型 V1.0。",
+        "order": 0,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 7,
+        "cat": "c3",
+        "title": "配合比报告审查系统",
+        "desc": "配合比报告智能审查系统单文件版，展示规则校核与结论输出。",
+        "order": 1,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 8,
+        "cat": "c3",
+        "title": "视频坍落度监控",
+        "desc": "视频坍落度检测、试块货架复核与素材管理三视图，内嵌 4 段压缩视频。",
+        "order": 2,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 9,
+        "cat": "c4",
+        "title": "混凝土发运审批流",
+        "desc": "发货单到审批流的本地演示包，含 4 个业务表单与汇报大屏。",
+        "order": 0,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 10,
+        "cat": "c4",
+        "title": "混凝土发运数据流转 · 汇报大屏",
+        "desc": "混凝土发运数据在各系统间的流转全景汇报大屏。",
+        "order": 1,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 11,
+        "cat": "c4",
+        "title": "混凝土发货单-1218",
+        "desc": "混凝土发货单表单（1218 版）所见即所得填写演示。",
+        "order": 2,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 12,
+        "cat": "c4",
+        "title": "发货单签收 · 移动端原型",
+        "desc": "发货单签收移动端原型，适配一线现场手机操作。",
+        "order": 3,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 13,
+        "cat": "c5",
+        "title": "混凝土链三单样表",
+        "desc": "三单样表联动：浇筑计划、发货单、签收单自动带入与 AI 校核。",
+        "order": 0,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 14,
+        "cat": "c6",
+        "title": "配合比校核",
+        "desc": "配合比校核本地工具，单文件离线可用（20MB 内嵌数据）。",
+        "order": 0,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 15,
+        "cat": "c6",
+        "title": "混凝土配合比智能校验审核系统",
+        "desc": "本地 OCR + 结构化字段抽取 + 可编辑规则引擎，内置两份真实样例报告。",
+        "order": 1,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 16,
+        "cat": "c6",
+        "title": "原材料比对 · 试验大纲合规校核",
+        "desc": "检测报告 × 试验大纲合规校核，16 份资料、35 个规则库、85 张页图。",
+        "order": 2,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 17,
+        "cat": "c6",
+        "title": "文档脱敏工具",
+        "desc": "PDF/Word/PPT 文档脱敏工具，内置 4 条真实历史任务与 109 条实体库。",
+        "order": 3,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 18,
+        "cat": "c7",
+        "title": "混凝土供应链规定 · 第12章 多方互动逻辑图",
+        "desc": "《混凝土供应链管理规定》第 12 章多方互动逻辑图。",
+        "order": 0,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 19,
+        "cat": "c7",
+        "title": "混凝土链管理规定 · 一页读懂",
+        "desc": "一页读懂混凝土链管理规定，面向一线的可视化速览。",
+        "order": 1,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 20,
+        "cat": "c7",
+        "title": "K0 风格页 · 六维对比",
+        "desc": "K0 风格页六维对比展示。",
+        "order": 2,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 21,
+        "cat": "c7",
+        "title": "智慧工地怎么看 · 答疑（第 2 批）",
+        "desc": "智慧工地怎么看 · 第 2 批答疑。",
+        "order": 3,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 22,
+        "cat": "c7",
+        "title": "从表证单书到逻辑数据实体 V2",
+        "desc": "从表证单书到逻辑数据实体 V2，数据结构化梳理成果。",
+        "order": 4,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 23,
+        "cat": "c7",
+        "title": "混凝土链指标层级示意图",
+        "desc": "混凝土链指标层级示意图。",
+        "order": 5,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 24,
+        "cat": "c7",
+        "title": "AE 系统关系图 · 示意图",
+        "desc": "AE 系统关系图示意图。",
+        "order": 6,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 25,
+        "cat": "c7",
+        "title": "核电建造事件与权威统计 2020–2025",
+        "desc": "核电建造事件与权威统计 2020–2025 数据可视化。",
+        "order": 7,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      },
+      {
+        "id": 26,
+        "cat": "c7",
+        "title": "混凝土供应链质量管理场景梳理专家研讨会纪要",
+        "desc": "混凝土供应链质量管理场景梳理专家研讨会纪要。",
+        "order": 8,
+        "pinned": 0,
+        "pinAt": 0,
+        "tags": [],
+        "addon": 0,
+        "path": "",
+        "author": ""
+      }
+    ]
+  }
+]
