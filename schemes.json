@@ -1267,7 +1267,9 @@
         }
       ],
       "memberId": "mb-myb054wo-l1mieo",
-      "likes": [],
+      "likes": [
+        "mb-myb054wo-l1mieo"
+      ],
       "order": 1010,
       "isDefault": false
     }
